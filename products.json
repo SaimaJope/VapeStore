@@ -1,0 +1,214 @@
+{
+  "products": [
+    {
+      "slug": "vozol-rave-4000-strawberry-mango",
+      "name": "Vozol Rave 4000 Strawberry Mango",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "BESTSELLER",
+      "description_html": "<p><strong>Juicy mango</strong> meets <strong>sweet strawberry</strong> for a smooth, clean draw which is powered by a reliable dual‑mesh coil for consistent flavor from the first puff to the last.</p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-4000-strawberry-mango/1.png"
+      ],
+      "status": "active",
+      "order": 1,
+      "tags": [
+        "mango",
+        "strawberry",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-blueberry-watermelon",
+      "name": "Vozol Rave 4000 Blueberry Watermelon",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>Ripe blueberry collides with refreshing watermelon for a bright, juicy blend powered by a reliable dual‑mesh coil for consistent flavor from first puff to last.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-blueberry-watermelon/1.png"
+      ],
+      "status": "active",
+      "order": 2,
+      "tags": [
+        "blueberry",
+        "watermelon",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-cool-mint",
+      "name": "Vozol Rave 4000 Cool Mint",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>Crisp cool mint delivers a frosty, ultra‑clean draw, energized by a dependable dual‑mesh coil for steady flavor all the way through.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-cool-mint/1.png"
+      ],
+      "status": "active",
+      "order": 3,
+      "tags": [
+        "cool",
+        "mint",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-double-apple",
+      "name": "Vozol Rave 4000 Double Apple",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>Sweet red apple meets tart green apple for a classic double‑apple mix, driven by a dual‑mesh coil that keeps the taste bold and balanced.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-double-apple/1.png"
+      ],
+      "status": "active",
+      "order": 4,
+      "tags": [
+        "double",
+        "apple",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-grape-ice",
+      "name": "Vozol Rave 4000 Grape Ice",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>Lush purple grape finished with a smooth icy chill—kept consistent and punchy by a dual‑mesh coil.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-grape-ice/1.png"
+      ],
+      "status": "active",
+      "order": 5,
+      "tags": [
+        "grape",
+        "ice",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-love-777",
+      "name": "Vozol Rave 4000 Love 777",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>A playful mixed‑fruit medley with a sweet candy twist, made smooth and consistent by a dual‑mesh coil.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-love-777/1.png"
+      ],
+      "status": "active",
+      "order": 6,
+      "tags": [
+        "love",
+        "777",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-peach-ice",
+      "name": "Vozol Rave 4000 Peach Ice",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>Sun‑ripened peach with a cool icy finish for a clean, juicy pull—stabled by a dual‑mesh coil from start to finish.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-peach-ice/1.png"
+      ],
+      "status": "active",
+      "order": 7,
+      "tags": [
+        "peach",
+        "ice",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-peach-raspberry-lemonade",
+      "name": "Vozol Rave 4000 Peach Raspberry Lemonade",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>Succulent peach, tangy raspberry and a squeeze of lemon for a sparkling lemonade vibe, delivered cleanly by a dual‑mesh coil.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-peach-raspberry-lemonade/1.png"
+      ],
+      "status": "active",
+      "order": 8,
+      "tags": [
+        "peach",
+        "raspberry",
+        "lemonade",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-watermelon-bubblegum",
+      "name": "Vozol Rave 4000 Watermelon Bubblegum",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>Classic watermelon candy fused with soft bubblegum notes, kept smooth by a dual‑mesh coil every puff.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-watermelon-bubblegum/1.png"
+      ],
+      "status": "active",
+      "order": 9,
+      "tags": [
+        "watermelon",
+        "bubblegum",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-strawberry-ice",
+      "name": "Vozol Rave 4000 Strawberry Ice",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>Sweet strawberry layered with an icy breeze for a crisp, refreshing draw that stays steady with a dual‑mesh coil.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-strawberry-ice/1.png"
+      ],
+      "status": "active",
+      "order": 10,
+      "tags": [
+        "strawberry",
+        "ice",
+        "vozol"
+      ]
+    },
+    {
+      "slug": "vozol-rave-40000-strawberry-watermelon",
+      "name": "Vozol Rave 4000 Strawberry Watermelon",
+      "class": "vapes",
+      "price": 24.9,
+      "strength": "20mg • 4000 puffs",
+      "badge": "",
+      "description_html": "<p>Juicy strawberry blends with refreshing watermelon for a crowd‑pleasing duo, kept consistent by a dual‑mesh coil.</p></p>\n<p><strong>Dual Puff Modes</strong></p>\n<ul>\n  <li><strong>Intense Mode:</strong> up to 15,000 puffs for a bolder hit</li>\n  <li><strong>Smooth Mode:</strong> up to 25,000 puffs for extended enjoyment</li>\n</ul>\n<p><strong>Specifications</strong></p>\n<ul>\n  <li><strong>E‑Liquid Volume:</strong> 18 ml (GHOST® Premium E‑liquid)</li>\n  <li><strong>Battery:</strong> 800 mAh rechargeable</li>\n  <li><strong>Charging:</strong> Type‑C fast charging</li>\n  <li><strong>Nicotine Strengths:</strong> 20 mg or 50 mg Nicotine Salts</li>\n  <li><strong>Coil:</strong> Dual Mesh Coil Technology</li>\n</ul>",
+      "images": [
+        "images/products/vozol-rave-40000-strawberry-watermelon/1.png"
+      ],
+      "status": "active",
+      "order": 11,
+      "tags": [
+        "strawberry",
+        "watermelon",
+        "vozol"
+      ]
+    }
+  ]
+}
